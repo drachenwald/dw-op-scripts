@@ -1,0 +1,3 @@
+python-dateutil
+requests
+# mysql-connector-python  # add when add_events_to_op.py actually writes to the DB

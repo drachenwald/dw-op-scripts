@@ -1,0 +1,9 @@
+.git
+.github
+*.md
+.env*
+*.secret
+*password*
+config.py
+backups
+__pycache__
